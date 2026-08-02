@@ -1,6 +1,6 @@
 # File Integrity Monitor (FIM)
 
-![CI](https://github.com/YOUR_USERNAME/file-integrity-monitor/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/CarlosBarbaHerrador/file-integrity-monitor/actions/workflows/ci.yml/badge.svg)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
@@ -26,7 +26,7 @@ Design choices:
 ## Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/file-integrity-monitor.git
+git clone https://github.com/CarlosBarbaHerrador/file-integrity-monitor.git
 cd file-integrity-monitor
 pip install -r requirements.txt
 ```

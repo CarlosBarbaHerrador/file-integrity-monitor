@@ -1,0 +1,19 @@
+# Copy this file to config.yaml and adjust the paths for your system.
+
+# Directories or individual files to watch.
+paths:
+  - "./watched"
+
+# Glob patterns (fnmatch-style) to skip, e.g. logs, temp files, VCS folders.
+exclude_patterns:
+  - "*.log"
+  - "*.tmp"
+  - "*/.git/*"
+  - "*/__pycache__/*"
+
+# Hash algorithm: any name accepted by hashlib.new() (sha256, sha1, md5, ...).
+algorithm: "sha256"
+
+# Where the baseline snapshot and log file are written.
+baseline_file: "baseline.json"
+log_file: "fim.log"
